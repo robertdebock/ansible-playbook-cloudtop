@@ -1,5 +1,3 @@
 ---
 
-gitlab_runner_token: "REDACTED"
-
-gitlab_runner_version: "15.2.2"
+gitlab_runner_registration_token: "REDACTED"
